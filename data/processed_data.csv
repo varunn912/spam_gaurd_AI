@@ -1,0 +1,601 @@
+label,message,processed_message
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
+spam,Congratulations! You've won $1000! Click here to claim your prize now!,congratul youv click claim prize
+spam,URGENT: Your account will be suspended. Verify now by clicking this link!,urgent account suspend verifi click link
+spam,FREE! Call now to claim your free iPhone! Limited time offer!,free call claim free iphon limit time offer
+spam,WINNER! You have been selected for a cash prize of $5000!,winner select cash prize
+spam,Get rich quick! Make money from home! No experience needed!,get rich quick make money home experi need
+spam,You have won a lottery! Claim your prize by sending your details!,lotteri claim prize send detail
+spam,Limited time offer! 90% discount on all products! Act now!,limit time offer discount product act
+spam,Your credit card has been charged! Click here to dispute the charge!,credit card charg click disput charg
+spam,FREE VIAGRA! No prescription needed! Order now!,free viagra prescript need order
+spam,Make $5000 per week working from home! No skills required!,make per week work home skill requir
+spam,Your account will be closed! Verify your identity immediately!,account close verifi ident immedi
+spam,Congratulations! You are our lucky winner! Claim your gift card!,congratul lucki winner claim gift card
+spam,FREE MONEY! Click here to get rich quick!,free money click get rich quick
+spam,URGENT: Update your account information to avoid suspension!,urgent updat account inform avoid suspens
+spam,You have inherited $1 million! Contact us to claim your inheritance!,inherit million contact us claim inherit
+spam,Get a loan with no credit check! Apply now!,get loan credit check appli
+spam,FREE GIFT! Limited time offer! Click here to claim yours!,free gift limit time offer click claim
+spam,Your package delivery failed! Click here to reschedule delivery!,packag deliveri fail click reschedul deliveri
+spam,Win a new car! Enter our contest now!,win new car enter contest
+spam,Make money online! Work from home opportunity!,make money onlin work home opportun
+spam,Your subscription will be cancelled! Renew now!,subscript cancel renew
+spam,FREE TRIAL! No credit card required!,free trial credit card requir
+spam,Congratulations! You've been selected for a special offer!,congratul youv select special offer
+spam,URGENT: Security alert on your account! Verify now!,urgent secur alert account verifi
+spam,Get paid to take surveys! Start earning today!,get paid take survey start earn today
+spam,FREE iPhone! Limited stock available!,free iphon limit stock avail
+spam,You have a new voicemail! Click here to listen!,new voicemail click listen
+spam,Win big in our casino! No deposit bonus!,win big casino deposit bonu
+spam,Your warranty is about to expire! Extend now!,warranti expir extend
+spam,FREE consultation! Expert advice available!,free consult expert advic avail
+ham,"Hey, are we still meeting for lunch tomorrow at 1 PM?",hey still meet lunch tomorrow pm
+ham,Thanks for the birthday wishes! Hope you have a great day!,thank birthday wish hope great day
+ham,Reminder: Your appointment is scheduled for 3 PM today.,remind appoint schedul pm today
+ham,Can you pick up milk and bread on your way home?,pick milk bread way home
+ham,The project deadline has been extended to next Friday.,project deadlin extend next friday
+ham,Happy birthday! Hope you have a wonderful celebration!,happi birthday hope wonder celebr
+ham,Meeting scheduled for tomorrow at 10 AM in conference room A.,meet schedul tomorrow confer room
+ham,Thanks for your help with the presentation yesterday.,thank help present yesterday
+ham,Please review the attached document and let me know your thoughts.,pleas review attach document let know thought
+ham,Don't forget about our dinner reservation tonight at 7 PM.,dont forget dinner reserv tonight pm
+ham,The quarterly report is due by Friday. Please submit it on time.,quarterli report due friday pleas submit time
+ham,Hope you're feeling better! Let me know if you need anything.,hope your feel better let know need anyth
+ham,Can we reschedule our meeting to Thursday instead?,reschedul meet thursday instead
+ham,The new policy document has been uploaded to the shared drive.,new polici document upload share drive
+ham,Please confirm your attendance for the team building event.,pleas confirm attend team build event
+ham,Your order has been shipped and will arrive in 2-3 business days.,order ship arriv busi day
+ham,Thank you for your prompt response to my previous email.,thank prompt respons previou email
+ham,The conference call is scheduled for 2 PM EST tomorrow.,confer call schedul pm est tomorrow
+ham,Please find the updated budget spreadsheet attached.,pleas find updat budget spreadsheet attach
+ham,Looking forward to seeing you at the conference next week.,look forward see confer next week
+ham,The system maintenance will be performed this weekend.,system mainten perform weekend
+ham,Your password will expire in 7 days. Please update it soon.,password expir day pleas updat soon
+ham,The training session has been moved to the main auditorium.,train session move main auditorium
+ham,Please submit your timesheet by end of day Friday.,pleas submit timesheet end day friday
+ham,The new software update is now available for download.,new softwar updat avail download
+ham,Thank you for your feedback on the proposal.,thank feedback propos
+ham,The client meeting has been rescheduled to next Tuesday.,client meet reschedul next tuesday
+ham,Please review the contract and return the signed copy.,pleas review contract return sign copi
+ham,The team lunch is planned for Friday at noon.,team lunch plan friday noon
+ham,Your annual performance review is scheduled for next month.,annual perform review schedul next month
